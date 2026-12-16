@@ -1,25 +1,25 @@
 class Wizlight < Formula
   desc "Async client for Philips WiZ smart bulbs over the local UDP protocol, plus the wizlight CLI"
   homepage "https://github.com/LucasAmion/wizlight-rs"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.1/wizlight-aarch64-apple-darwin.tar.xz"
-      sha256 "6b3673714ded3cc7157c66c6631720be204cb605d44b1d759080257ff4abdc1b"
+      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.2/wizlight-aarch64-apple-darwin.tar.xz"
+      sha256 "b305c602f9973c7ff0ad7e6fba6e944b8bcad8299a9afb0a139f051c7de3c91c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.1/wizlight-x86_64-apple-darwin.tar.xz"
-      sha256 "5128c4cfefb1a5af2916f5d2a845bb7fd8b6ba982de68026decc8908b037f590"
+      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.2/wizlight-x86_64-apple-darwin.tar.xz"
+      sha256 "5184fe71065df7d509da15e579f1e8a41af00c57f98f371afe8714dde63ef790"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.1/wizlight-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "2c53c4c0d1b689eb5e7263a5af63864531c8cf03805c0e02b4e9cc389b7dc864"
+      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.2/wizlight-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "4c03b11fd0c5f47e749855e4f10d930f23a793557c86e9f8ef5e91c146a31224"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.1/wizlight-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a767c88e4506dc4e577afc4d1c17076a04ac3beee33608190684132f2002e996"
+      url "https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.2/wizlight-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "de0185beb5b4af3a6048ed5caf335fb757d8c080e3782306b502e3a82092301e"
     end
   end
   license "MIT"
